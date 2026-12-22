@@ -1,0 +1,9 @@
+node_modules/
+test-results/
+*.tmp
+dist/
+.env
+.env.*
+RFI-*.json
+staging/
+*.zip

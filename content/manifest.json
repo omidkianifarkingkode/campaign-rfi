@@ -1,0 +1,172 @@
+{
+  "project": "campaign-multigame-fa",
+  "language": "fa",
+  "direction": "rtl",
+  "start": "overview",
+  "pages": [
+    {
+      "id": "overview",
+      "label": "۱. معرفی و زمینهٔ پروژه",
+      "file": "pages/01-overview.md",
+      "decisions": "pages/01-decisions.json"
+    },
+    {
+      "id": "problem",
+      "label": "۲. شرح مسئله",
+      "file": "pages/02-problem.md"
+    },
+    {
+      "id": "requirements",
+      "label": "۳. نیازمندی‌های عملکردی",
+      "file": "pages/03-requirements.md"
+    }
+  ],
+  "sections": [
+    {
+      "id": "3.1",
+      "title": "مدیریت کمپین",
+      "from": "Q-03",
+      "to": "Q-07",
+      "status": "ready",
+      "file": "sections/03-01-campaign-management.json",
+      "extraIds": [
+        "Q-114"
+      ]
+    },
+    {
+      "id": "3.2",
+      "title": "مدیریت حساب و هویت بازیکنان",
+      "from": "Q-08",
+      "to": "Q-12",
+      "status": "ready",
+      "file": "sections/03-02-account-identity.json",
+      "extraIds": [
+        "Q-115"
+      ]
+    },
+    {
+      "id": "3.3",
+      "title": "عضویت و مشارکت",
+      "from": "Q-13",
+      "to": "Q-17",
+      "status": "ready",
+      "file": "sections/03-03-campaign-participation.json",
+      "extraIds": [
+        "Q-116"
+      ]
+    },
+    {
+      "id": "3.4",
+      "title": "پروفایل بازیکنان",
+      "from": "Q-18",
+      "to": "Q-22",
+      "status": "ready",
+      "file": "sections/03-04-player-profile.json"
+    },
+    {
+      "id": "3.5",
+      "title": "اتصال بازی‌ها به کمپین",
+      "from": "Q-23",
+      "to": "Q-27",
+      "status": "ready",
+      "file": "sections/03-05-game-integration.json",
+      "extraIds": [
+        "Q-117"
+      ]
+    },
+    {
+      "id": "3.6",
+      "title": "محاسبه و تجمیع امتیاز",
+      "from": "Q-28",
+      "to": "Q-34",
+      "status": "ready",
+      "file": "sections/03-06-scoring.json"
+    },
+    {
+      "id": "3.7",
+      "title": "اعتبار نتایج و رسیدگی به تخلف",
+      "from": "Q-35",
+      "to": "Q-41",
+      "status": "ready",
+      "file": "sections/03-07-anti-cheat-moderation.json"
+    },
+    {
+      "id": "3.8",
+      "title": "لیدربورد و تساوی امتیاز",
+      "from": "Q-42",
+      "to": "Q-47",
+      "status": "ready",
+      "file": "sections/03-08-leaderboard-ranking.json"
+    },
+    {
+      "id": "3.9",
+      "title": "پایان رقابت و تعیین برندگان",
+      "from": "Q-48",
+      "to": "Q-55",
+      "status": "ready",
+      "file": "sections/03-09-competition-finalization-winners.json",
+      "extraIds": [
+        "Q-118"
+      ]
+    },
+    {
+      "id": "3.10",
+      "title": "مدیریت جوایز و هویت برندگان",
+      "from": "Q-56",
+      "to": "Q-64",
+      "status": "ready",
+      "file": "sections/03-10-prize-management.json"
+    },
+    {
+      "id": "3.11",
+      "title": "پشتیبانی بازیکنان",
+      "from": "Q-65",
+      "to": "Q-72",
+      "status": "ready",
+      "file": "sections/03-11-customer-support.json"
+    },
+    {
+      "id": "3.12",
+      "title": "تحلیل داده و گزارش‌گیری",
+      "from": "Q-73",
+      "to": "Q-81",
+      "status": "ready",
+      "file": "sections/03-12-analytics-reporting.json"
+    },
+    {
+      "id": "3.13",
+      "title": "مدیریت مأموریت‌ها",
+      "from": "Q-82",
+      "to": "Q-89",
+      "status": "ready",
+      "file": "sections/03-13-mission-management.json"
+    },
+    {
+      "id": "3.14",
+      "title": "تاریخچهٔ فعالیت و امتیاز بازیکن",
+      "from": "Q-90",
+      "to": "Q-96",
+      "status": "ready",
+      "file": "sections/03-14-player-activity-score-history.json",
+      "extraIds": [
+        "Q-119"
+      ]
+    },
+    {
+      "id": "3.15",
+      "title": "مدیریت و کنترل دسترسی",
+      "from": "Q-97",
+      "to": "Q-104",
+      "status": "ready",
+      "file": "sections/03-15-administration-access-control.json"
+    },
+    {
+      "id": "3.16",
+      "title": "اعلان‌ها و ارتباط با بازیکنان",
+      "from": "Q-105",
+      "to": "Q-113",
+      "status": "ready",
+      "file": "sections/03-16-notifications-player-communication.json"
+    }
+  ]
+}
